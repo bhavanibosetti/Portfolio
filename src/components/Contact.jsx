@@ -73,7 +73,7 @@ export default function Contact() {
 
             <div>
               <span className="contact__item-label" style={{ marginBottom: '10px' }}>
-                Profiles (Placeholders)
+                Profiles
               </span>
               <div className="contact__socials">
                 {personalInfo.socials.linkedin ? (

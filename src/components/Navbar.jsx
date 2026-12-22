@@ -36,7 +36,7 @@ export default function Navbar() {
           <span className="navbar__logo" aria-hidden="true">
             {personalInfo.initials}
           </span>
-          <span>{personalInfo.name}</span>
+          <span>{personalInfo.shortName} Bosetti</span>
         </a>
 
         <nav aria-label="Primary navigation">

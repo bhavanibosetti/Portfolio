@@ -16,7 +16,7 @@ export const personalInfo = {
   resumeFileName: 'Bosetti_Bhavani_Resume.pdf',
   profileImage: '/profile-placeholder.svg',
   socials: {
-    linkedin: '',
+    linkedin: 'https://www.linkedin.com/in/bhanuu-bosetti-552378382',
     github: 'https://github.com/bhavanibosetti',
   },
 };
@@ -111,7 +111,20 @@ export const skillCategories = [
   },
 ];
 
-export const projectsData = [];
+export const projectsData = [
+  {
+    id: 'smart-dining',
+    title: 'Smart Dining Website',
+    category: 'Web-Based Dining Project',
+    statusLabel: 'Live Project',
+    description:
+      'A smart dining web experience designed to modernize restaurant ordering and reservation workflows.',
+    technologies: ['Web Application', 'Responsive UI', 'Dining Platform'],
+    isPlaceholderTech: false,
+    githubUrl: 'https://github.com/ketinenipavan/Smart-Dining',
+    liveDemoUrl: 'https://smart-dining.vercel.app/',
+  },
+];
 
 export const strengthsData = [
   {
